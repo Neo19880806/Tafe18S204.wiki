@@ -6,4 +6,6 @@ Welcome to the Tafe18S204 wiki!
 
 [feat_ShoppingList](https://github.com/Neo19880806/Tafe18S204/wiki/feat_ShoppingList)
 
+[feat_Personal](https://github.com/Neo19880806/Tafe18S204/wiki/feat_PersonalInfo)
+
 
