@@ -8,4 +8,7 @@ Welcome to the Tafe18S204 wiki!
 
 [feat_PersonalInfo](https://github.com/Neo19880806/Tafe18S204/wiki/feat_PersonalInfo)
 
+[feat_ContactDetails](https://github.com/Neo19880806/Tafe18S204/wiki/feat_ContactDetails)
+
+
 
