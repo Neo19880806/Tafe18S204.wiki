@@ -1,14 +1,14 @@
 Here are our team member structure!
 <table>
 <tr>
-<td>1,1</td>
-<td>1,2</td>
-<td>1,2</td>
+<td>First Name</td>
+<td>Last Name</td>
+<td>Git Profile</td>
 </tr>
 <tr>
-<td>2,1</td>
-<td>2,2</td>
-<td>2,3</td>
+<td>Daniel</td>
+<td>Bialous</td>
+<td>https://github.com/DanielBialous</td>
 </tr>
 <tr>
 <td>3,1</td>
