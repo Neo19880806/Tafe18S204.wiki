@@ -1,28 +1,21 @@
 Here are our team member structure!
 <table>
 <tr>
-<td>First Name</td>
-<td>Last Name</td>
-<td>Git Profile</td>
+<td>Collaborators</td>
+<td>Responsibilities</td>
 </tr>
 <tr>
-<td>Daniel</td>
-<td>Bialous</td>
-<td>https://github.com/DanielBialous</td>
+<td>Guojing LIANG</td>
+<td>Initial loading of code into the master. Then sync to the GitHub in the repository.<br>
+Develop feat_AppointmentList, feat_ShoppingList branch<br>
+</td>
 </tr>
 <tr>
-<td>3,1</td>
-<td>3,2</td>
-<td>3,3</td>
+<td>Zhoukang XIONG</td>
+<td>Develop feat_PersonalInfo branch<br></td>
 </tr>
 <tr>
-<td>4,1</td>
-<td>4,2</td>
-<td>4,3</td>
-</tr>
-<tr>
-<td>5,1</td>
-<td>5,2</td>
-<td>5,3</td>
+<td>Daniel Bialous</td>
+<td>Develop feat_ContactDetail branch</td>
 </tr>
 </table>
