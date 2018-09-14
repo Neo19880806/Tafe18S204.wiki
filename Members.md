@@ -1,8 +1,8 @@
 Here are our team member structure!
 <table>
 <tr>
-<td>**Collaborators**</td>
-<td>**Responsibilities**</td>
+<th>Collaborators</th>
+<th>Responsibilities</th>
 </tr>
 <tr>
 <td>Guojing LIANG</td>
