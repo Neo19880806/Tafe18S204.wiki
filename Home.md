@@ -2,7 +2,7 @@ Welcome to the Tafe18S204 wiki!
 
 [Title](https://github.com/Neo19880806/Tafe18S204/wiki/Title)
 
-[summary](https://github.com/Neo19880806/Tafe18S204/wiki/Summary)
+[Summary](https://github.com/Neo19880806/Tafe18S204/wiki/Summary)
 
 [Members](https://github.com/Neo19880806/Tafe18S204/wiki/Members)
 
